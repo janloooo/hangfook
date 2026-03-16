@@ -1,0 +1,25 @@
+{
+  "case_id": "session-feedback-001",
+  "label": "Replace with a case label",
+  "source_type": "user-feedback",
+  "source_reference": "Replace with where the follow-up came from.",
+  "privacy_level": "private",
+  "consent": "granted",
+  "learning_status": "collected",
+  "review_focus": [
+    "Replace with any automatic or manual follow-up focus."
+  ],
+  "observed_outcomes": [
+    {
+      "theme": "career",
+      "alignment": "partial",
+      "timeframe": "2025-2026",
+      "summary": "Replace with what actually happened."
+    }
+  ],
+  "review_summary": "Replace with a concise feedback summary.",
+  "improvement_hypotheses": [
+    "Replace with a possible rule or wording improvement."
+  ],
+  "promote_to_regression_candidate": false
+}

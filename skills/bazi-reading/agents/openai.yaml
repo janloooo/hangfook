@@ -1,0 +1,4 @@
+interface:
+  display_name: "BaZi Reading"
+  short_description: "Structured Four Pillars chart analysis workflow"
+  default_prompt: "Use $bazi-reading to analyze a birth chart with explicit reasoning and uncertainty notes."

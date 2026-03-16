@@ -1,0 +1,41 @@
+{
+  "cases": [
+    {
+      "id": "late-zi-shanghai",
+      "label": "Late Zi Shanghai Example",
+      "source_reference": "Replace with a classical citation, public article, or internal review note.",
+      "review_focus": [
+        "Check whether the late-Zi alternate chart is surfaced clearly.",
+        "Check whether the briefing keeps the day-master uncertainty visible."
+      ],
+      "input": {
+        "birth_date": "1990-01-01",
+        "birth_time": "23:30",
+        "birthplace": "Shanghai, China",
+        "timezone": "Asia/Shanghai",
+        "gender": "male",
+        "time_precision": "exact",
+        "source_note": "example review manifest case"
+      }
+    },
+    {
+      "id": "kashgar-solar-time",
+      "label": "Kashgar Solar Time Example",
+      "source_reference": "Replace with a reviewer note about whether true solar time should matter for this chart.",
+      "review_focus": [
+        "Check whether the solar-time review adds useful clarity.",
+        "Check whether hour-sensitive conclusions are kept provisional."
+      ],
+      "input": {
+        "birth_date": "1990-12-15",
+        "birth_time": "13:20",
+        "birthplace": "Kashgar, China",
+        "longitude": 75.9898,
+        "timezone": "Asia/Shanghai",
+        "gender": "male",
+        "time_precision": "exact",
+        "source_note": "example review manifest case"
+      }
+    }
+  ]
+}
